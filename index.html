@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Myntra UI Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">MYNTRA</div>
+
+<nav>
+<button onclick="filterCategory('Men')">MEN</button>
+<button onclick="filterCategory('Women')">WOMEN</button>
+<button onclick="filterCategory('Kids')">KIDS</button>
+<button onclick="filterCategory('Beauty')">BEAUTY</button>
+<button onclick="showAll()">ALL</button>
+</nav>
+
+<input id="searchBar" type="text" placeholder="Search products..." onkeyup="searchProduct()">
+
+<div class="icons">
+<span onclick="openWishlist()">Wishlist ❤️</span>
+<span onclick="openCart()">Bag 🛍 <span id="cartCount">0</span></span>
+</div>
+
+</header>
+
+
+<section class="banner">
+
+<h1>Summer sale is live now!</h1>
+<p>Flat ₹500 OFF</p>
+<button onclick="showAll()">Shop Now</button>
+
+</section>
+
+
+<section class="products">
+
+<h2>Trending Products</h2>
+
+<div id="product-container" class="product-container"></div>
+
+</section>
+
+
+<section id="cartSection" class="popup hidden">
+<h2>Your Bag</h2>
+<div id="cartItems"></div>
+<button onclick="closeCart()">Close</button>
+</section>
+
+
+<section id="wishlistSection" class="popup hidden">
+<h2>Your Wishlist</h2>
+<div id="wishlistItems"></div>
+<button onclick="closeWishlist()">Close</button>
+</section>
+
+
+<footer>
+<p>Design Thinking Assignment</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
